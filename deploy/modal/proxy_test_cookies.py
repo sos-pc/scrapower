@@ -1,10 +1,11 @@
+import os
 """Modal proxy test WITH cookies."""
 
 import os
 import subprocess
 import sys
 
-proxy = "socks5://scrapower:REDACTED@scrapower.talos-int.com:1081"
+proxy = os.environ.get("WG_PROXY", "")
 # fetch cookies from coordinator
 import urllib.request
 
